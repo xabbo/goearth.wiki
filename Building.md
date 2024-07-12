@@ -2,7 +2,7 @@ The Go compiler supports cross-compilation with the `GOOS` and `GOARCH` environm
 
 To build your extension for Mac set `GOOS=darwin`. \
 I recommend building binaries for both `amd64` and `arm64` architectures to support both Intel and Apple silicon chips. \
-These can be combined into a universal binary using a tool such as [lipo](https://github.com/konoui/lipo).
+These can be combined into a universal binary using a tool such as [lipo](https://github.com/konoui/lipo) which can be installed with `go install github.com/konoui/lipo@latest`.
 
 The following are example build scripts to build binaries for Windows, Mac and Linux using `lipo` to build the universal binary for Mac.
 
