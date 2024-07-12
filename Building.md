@@ -4,7 +4,7 @@ To build your extension for Mac set `GOOS=darwin`. \
 I recommend building binaries for both `amd64` and `arm64` architectures to support both Intel and Apple silicon chips. \
 These can be combined into a universal binary using a tool such as [lipo](https://github.com/konoui/lipo).
 
-The following are example build scripts using `lipo` to build the universal binary for Mac.
+The following are example build scripts to build binaries for Windows, Mac and Linux using `lipo` to build the universal binary for Mac.
 
 ### Bash
 ```sh
